@@ -1,7 +1,16 @@
 # Using fscpy with MRtrix3 outputs
 
-Minimal examples for both FSC workflows, starting from standard MRtrix3 processing.
+Minimal examples for both FSC workflows, starting from typical MRtrix3 processing.
 Written for fscpy ≥ 2.1.2.
+
+> **Note:** fscpy is an independent project. It is not affiliated with, endorsed
+> by, or otherwise connected to MRtrix3 or its developers. MRtrix3 is fabulous
+> software, but here it serves only as a practical example of how the structural
+> inputs can be prepared. Any software that produces equivalent outputs (FOD
+> images in the expected spherical-harmonic convention, tractograms with
+> per-streamline parcel assignments, connectivity matrices) can be used instead.
+> MRtrix3 commands and options may vary between versions, so please consult its
+> documentation for details.
 
 ```bash
 pip install "fscpy[voxel,amg]"     # voxel workflow + faster solver, parcellation needs only "fscpy"
